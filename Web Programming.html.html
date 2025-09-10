@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Homepage - Web Programming Practical</title>
+    <style>
+        /* Global Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        /* Header Styles */
+        header {
+            background: linear-gradient(135deg, #2c3e50, #3498db);
+            color: white;
+            padding: 40px 0;
+            text-align: center;
+            margin-bottom: 30px;
+            border-bottom: 5px solid #e74c3c;
+        }
+        
+        header h1 {
+            font-size: 2.8rem;
+            margin-bottom: 10px;
+        }
+        
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        
+        /* Navigation */
+        nav {
+            background-color: #2c3e50;
+            padding: 15px 0;
+            margin-bottom: 30px;
+        }
+        
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+        }
+        
+        nav ul li {
+            margin: 0 15px;
+        }
+        
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            padding: 5px 10px;
+            border-radius: 4px;
+            transition: background-color 0.3s;
+        }
+        
+        nav ul li a:hover {
+            background-color: #3498db;
+        }
+        
+        /* Section Styles */
+        section {
+            background-color: white;
+            padding: 25px;
+            margin-bottom: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        section h2 {
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        
+        /* Personal Info Section */
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        
+        .info-card {
+            background-color: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid #3498db;
+        }
+        
+        /* Table Styles */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        
+        table th, table td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        table th {
+            background-color: #3498db;
+            color: white;
+        }
+        
+        table tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+        
+        table tr:hover {
+            background-color: #e3f2fd;
+        }
+        
+        /* Form Styles */
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+        
+        .form-control {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 16px;
+        }
+        
+        .checkbox-group, .radio-group {
+            margin: 10px 0;
+        }
+        
+        .btn {
+            background-color: #3498db;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background-color 0.3s;
+        }
+        
+        .btn:hover {
+            background-color: #2980b9;
+        }
+        
+        /* Image Styles */
+        .image-container {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            margin: 20px 0;
+        }
+        
+        .image-card {
+            width: 45%;
+            min-width: 300px;
+            margin: 10px;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        
+        .image-card img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        .image-card p {
+            padding: 10px;
+            background-color: #f8f9fa;
+            text-align: center;
+        }
+        
+        /* Footer Styles */
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 40px;
+        }
+        
+        /* Quote Styles */
+        .quote {
+            font-style: italic;
+            border-left: 4px solid #e74c3c;
+            padding-left: 20px;
+            margin: 20px 0;
+            background-color: #f8f9fa;
+            padding: 20px;
+            border-radius: 4px;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            nav ul li {
+                margin: 5px 0;
+            }
+            
+            .image-card {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <h1>Seleman Komba</h1>
+        <p>Web Developer & Programmer</p>
+    </header>
+    
+    <div class="container">
+        <!-- Navigation -->
+        <nav>
+            <ul>
+                <li><a href="#personal-info">Personal Info</a></li>
+                <li><a href="#hobbies">Hobbies</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#favorite-links">Favorite Links</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact-info">Contact Info</a></li>
+            </ul>
+        </nav>
+        
+        <!-- Personal Info Section -->
+        <section id="personal-info">
+            <h2>Personal Information</h2>
+            <div class="info-grid">
+                <div class="info-card">
+                    <h3>About Me</h3>
+                    <p>Hello! I'm Seleman Komba, a passionate web developer and student at The Open University of Tanzania. I'm currently studying Web Programming and enjoy creating interactive and user-friendly websites.</p>
+                    <p>I was born and raised in Dar es Salaam, Tanzania. I have always been fascinated by technology and how it can be used to solve real-world problems.</p>
+                </div>
+                <div class="info-card">
+                    <h3>Basic Details</h3>
+                    <p><strong>Name:</strong> Seleman Komba</p>
+                    <p><strong>Age:</strong> 28 years</p>
+                    <p><strong>Location:</strong> Dar es Salaam, Tanzania</p>
+                    <p><strong>Email:</strong> selemankomba11@gmail.com</p>
+                    <p><strong>Phone:</strong> +255 715 999 255</p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Hobbies Section -->
+        <section id="hobbies">
+            <h2>Hobbies & Interests</h2>
+            <p>In my free time, I enjoy various activities that help me relax and learn new things. Here are some of my favorite hobbies:</p>
+            
+            <div class="info-grid">
+                <div class="info-card">
+                    <h3>Web Development</h3>
+                    <p>I love creating websites and web applications. I'm currently learning <strong>JavaScript</strong> and <strong>React</strong> to enhance my front-end development skills.</p>
+                </div>
+                <div class="info-card">
+                    <h3>Photography</h3>
+                    <p>I enjoy capturing moments and landscapes. Photography allows me to express my creativity and see the world from different perspectives.</p>
+                </div>
+            </div>
+            
+            <h3>My Favorite Books</h3>
+            <ul>
+                <li>Clean Code by Robert C. Martin</li>
+                <li>You Don't Know JS by Kyle Simpson</li>
+                <li>Design Patterns by Erich Gamma</li>
+                <li>The Pragmatic Programmer by Andrew Hunt</li>
+                <li>Rich Dad Poor Dad by Robert Kiyosaki</li>
+            </ul>
+            
+            <div class="quote">
+                <h3>Favorite Quote</h3>
+                <p>"Failure is a success if you learn from it." - Nelson Mandela</p>
+            </div>
+        </section>
+        
+        <!-- Favorite Links Section -->
+        <section id="favorite-links">
+            <h2>Favorite Links</h2>
+            <p>Here are some websites I frequently visit for learning and entertainment:</p>
+            <ul>
+                <li><a href="https://www.out.ac.tz" target="_blank">The Open University of Tanzania</a> - My university's official website</li>
+                <li><a href="https://elms.out.ac.tz/" target="_blank">Moodle</a> - OUT Learning Platform</li>
+                <li><a href="https://www.freecodecamp.org" target="_blank">freeCodeCamp</a> - Great resource for learning web development</li>
+                <li><a href="https://portal.ajira.go.tz/" target="_blank">Ajira Portal</a> - Ajira Portal</li>
+                <li><a href="https://github.com" target="_blank">GitHub</a> - Code hosting platform for version control and collaboration</li>
+            </ul>
+        </section>
+        
+        <!-- Gallery Section -->
+        <section id="gallery">
+            <h2>Photo Gallery</h2>
+            <div class="image-container">
+                <div class="image-card">
+                    <img src="C:\Users\Seleman\Desktop/image.jpg" alt="My Photo">
+                    <p>My Photo</p>
+                </div>
+                <div class="image-card">
+                    <img src="C:\Users\Seleman\Desktop/image2.jpg" alt="Landscape">
+                    <p>Natural Landscape</p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Contact Form Section -->
+        <section id="contact-form">
+            <h2>Contact Form</h2>
+            <form id="userForm">
+                <div class="form-group">
+                    <label for="firstName">First Name:</label>
+                    <input type="text" id="firstName" name="firstName" class="form-control" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="lastName">Last Name:</label>
+                    <input type="text" id="lastName" name="lastName" class="form-control" required>
+                </div>
+                
+                <div class="form-group">
+                    <label>Gender:</label>
+                    <div class="radio-group">
+                        <input type="radio" id="male" name="gender" value="male" required>
+                        <label for="male">Male</label>
+                    </div>
+                    <div class="radio-group">
+                        <input type="radio" id="female" name="gender" value="female">
+                        <label for="female">Female</label>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label>Please choose your favorite foods:</label>
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="steak" name="food" value="steak">
+                        <label for="steak">Steak</label>
+                    </div>
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="pizza" name="food" value="pizza">
+                        <label for="pizza">Pizza</label>
+                    </div>
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="chicken" name="food" value="chicken">
+                        <label for="chicken">Chicken</label>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="quote">Enter your favorite quote:</label>
+                    <textarea id="quote" name="quote" class="form-control" rows="3"></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label for="educationLevel">Select a Level of Education:</label>
+                    <select id="educationLevel" name="educationLevel" class="form-control" required>
+                        <option value="">--Select--</option>
+                        <option value="primary">Primary Education</option>
+                        <option value="secondary">Secondary Education</option>
+                        <option value="diploma">Diploma</option>
+                        <option value="bachelor">Bachelor's Degree</option>
+                        <option value="master">Master's Degree</option>
+                        <option value="phd">PhD</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label>Select your favorite time of day:</label>
+                    <div class="radio-group">
+                        <input type="radio" id="morning" name="timeOfDay" value="morning" required>
+                        <label for="morning">Morning</label>
+                    </div>
+                    <div class="radio-group">
+                        <input type="radio" id="day" name="timeOfDay" value="day">
+                        <label for="day">Day</label>
+                    </div>
+                    <div class="radio-group">
+                        <input type="radio" id="night" name="timeOfDay" value="night">
+                        <label for="night">Night</label>
+                    </div>
+                </div>
+                
+                <button type="submit" class="btn">Submit</button>
+            </form>
+        </section>
+    </div>
+    
+    <!-- Footer -->
+    <footer>
+        <p>Page Location: <span id="pageLocation"></span></p>
+        <p>Last Modified: <span id="lastModified"></span></p>
+        <p>&copy; 2025 John Doe - Web Programming Assignment</p>
+    </footer>
+
+    <script>
+        // Display page location and last modified date
+        document.getElementById('pageLocation').textContent = window.location.href;
+        document.getElementById('lastModified').textContent = document.lastModified;
+        
+        // Form submission handling
+        document.getElementById('userForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Form submitted successfully! In a real application, this data would be saved to a database.');
+            // Here you would typically send the data to a server-side script
+            this.reset();
+        });
+    </script>
+</body>
+</html>
